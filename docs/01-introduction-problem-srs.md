@@ -98,8 +98,8 @@ Each requirement has a unique identifier for traceability.
 
 #### Account and access management
 
-- **FR-01 Registration:** The system shall allow a customer to create an account using required identity and contact fields.
-- **FR-02 Input validation:** The system shall validate required fields, email format, password policy, and permitted field lengths before accepting account data.
+- **FR-01 Registration:** On a user's first successful sign-in through the configured identity provider, the system shall create an application account with the default customer role.
+- **FR-02 Input validation:** The system shall validate required booking fields, phone number format, weight range, and permitted field lengths before accepting parcel data.
 - **FR-03 Login:** The system shall authenticate a registered user using valid credentials.
 - **FR-04 Logout:** The system shall allow an authenticated user to end the current session.
 - **FR-05 Role authorization:** The system shall restrict customer, staff, and administrator functions according to the authenticated account’s role.
@@ -175,7 +175,7 @@ The final schema shall define primary keys, foreign keys, uniqueness rules, requ
 
 | Use case | Primary actor | Result |
 |---|---|---|
-| Register account | Customer | Customer account is created after validation. |
+| Create application account | Customer | First successful identity-provider sign-in creates the customer's application account. |
 | Sign in | Customer, staff, administrator | User is authenticated and sees the correct role-based area. |
 | Book parcel | Customer or staff | Booking is stored and assigned a tracking reference. |
 | Track parcel | Customer or permitted visitor | Current status and approved tracking details are displayed. |

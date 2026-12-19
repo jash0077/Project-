@@ -686,6 +686,7 @@ function buildCronUser(
     loginMethod: null,
     teamRole: null,
     role: "user",
+    courierRole: "customer",
     createdAt: now,
     updatedAt: now,
     lastSignedIn: now,
